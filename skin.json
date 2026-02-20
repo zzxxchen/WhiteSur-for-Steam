@@ -58,7 +58,8 @@
 			"default": "Adwaita",
 			"values": {
 				"Adwaita": { "TargetCss": { "affects": [".*"], "src": "adwaita/fonts/adwaita/adwaita.css" } },
-				"Cantarell": { "TargetCss": { "affects": [".*"], "src": "adwaita/fonts/cantarell/cantarell.css" } }
+				"Cantarell": { "TargetCss": { "affects": [".*"], "src": "adwaita/fonts/cantarell/cantarell.css" } },
+				"SarasaGothicSC": { "TargetCss": { "affects": [".*"], "src": "adwaita/fonts/sarasagothicsc/sarasagothicsc.css" } }
 			}
 		},
 		"Window controls theme": {

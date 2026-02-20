@@ -1,13 +1,7 @@
-# Adwaita for Steam
+# WhiteSur for Steam
 
-A skin to make Steam look more like a native GNOME app
-
-<p align="center">
-	<img alt="Store" src="/screenshots/store.png?raw=true" width="45%">
-	&nbsp; &nbsp; &nbsp; &nbsp;
-	<img alt="Library" src="/screenshots/library.png?raw=true" width="45%">
-</p>
-
+A skin to make Steam better fit the WhiteSur theme.
+![screenshots](/screenshots/library.png)
 ### Limitations
 
 * **Steam updates may reset theme**: While the installer will patch steam files in order to theme the interface, these files may be reset by steam updates. If this happens, you will need to reinstall to repatch them.
@@ -70,8 +64,8 @@ A skin to make Steam look more like a native GNOME app
 ### With installer script
 
 ```bash
-git clone https://github.com/tkashkin/Adwaita-for-Steam
-cd Adwaita-for-Steam
+git clone https://github.com/zzxxchen/WhiteSur-for-Steam
+cd WhiteSur-for-Steam
 ./install.py
 ```
 
@@ -82,7 +76,7 @@ cd Adwaita-for-Steam
 | --help                  | -h    |                                                          | Show help message                                |
 | --list-options          | -l    |                                                          | List available themes and extras                 |
 | --color-theme           | -c    | [Colortheme](/adwaita/colorthemes)                       | Change color theme                               |
-| --font                  | -f    | adwaita / cantarell                                      | Change font family                               |
+| --font                  | -f    | adwaita / cantarell/sarasagothicsc                       | Change font family                               |
 | --windowcontrols-theme  |       | auto / adwaita / breeze / windows / macos                | Change window control buttons style              |
 | --windowcontrols-layout |       | auto / gnome / pantheon / windows / macos / \[custom]    | Change window control buttons position and order |
 | --custom-css            |       |                                                          | Enable [custom css](/custom)                     |
@@ -94,30 +88,5 @@ cd Adwaita-for-Steam
 
 ```bash
 # List options
-./install.py -l
-# Install with customizations
-./install.py -c nord -e login/hide_qr -e library/hide_whats_new
+./install.py --windowcontrols-theme macos --windowcontrols-layout windows -t linux -f sarasagothicsc
 ```
-
-<details><summary>Custom CSS</summary>
-
-If you wish to include your own custom CSS, see [custom](/custom) and use the `--custom-css` flag.
-
-```bash
-./install.py --custom-css
-```
-
-</details>
-
-### With graphical installer
-
-Use the [graphical installer](https://github.com/Foldex/AdwSteamGtk) by [@Foldex](https://github.com/Foldex).
-
-<a href="https://flathub.org/apps/details/io.github.Foldex.AdwSteamGtk"><img width="200" alt="Download on Flathub" src="https://flathub.org/assets/badges/flathub-badge-i-en.svg"/></a>
-
-### Windows Install
-
-- Download the [Latest Release](https://github.com/tkashkin/Adwaita-for-Steam/releases)
-- Ensure you have [Python](#requirements) installed
-- Double click the `install_windows` bat script and follow the prompts
-

@@ -46,7 +46,8 @@
             "type":  "dropdown",
             "values": {
                 "Adwaita": { "adwaita/fonts/adwaita/adwaita.css": ["all"] },
-                "Cantarell": { "adwaita/fonts/cantarell/cantarell.css": ["all"] }
+                "Cantarell": { "adwaita/fonts/cantarell/cantarell.css": ["all"] },
+                "SarasaGothicSC": { "adwaita/fonts/sarasagothicsc/sarasagothicsc.css": ["all"] }
             }
         },
         "Window Controls Theme": {

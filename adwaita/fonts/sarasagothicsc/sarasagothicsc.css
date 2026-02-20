@@ -1,0 +1,59 @@
+@font-face
+{
+	font-family: "SarasaGothicSC";
+	font-style: normal;
+	font-weight: 100 900;
+	src: url("sans/SarasaGothicSC-Regular.ttf") format("truetype");
+	font-display: swap;
+}
+
+@font-face
+{
+	font-family: "SarasaGothicSC";
+	font-style: italic;
+	font-weight: 100 900;
+	src: url("sans/SarasaGothicSC-Italic.ttf") format("truetype");
+	font-display: swap;
+}
+
+@font-face
+{
+	font-family: "SarasaMonoSC";
+	font-style: normal;
+	font-weight: 400;
+	src: url("mono/SarasaMonoSC-Regular.ttf") format("truetype");
+	font-display: swap;
+}
+
+@font-face
+{
+	font-family: "SarasaMonoSC";
+	font-style: italic;
+	font-weight: 400;
+	src: url("mono/SarasaMonoSC-Italic.ttf") format("truetype");
+	font-display: swap;
+}
+
+@font-face
+{
+	font-family: "SarasaMono";
+	font-style: normal;
+	font-weight: 700;
+	src: url("mono/SarasaMonoSC-Bold.ttf") format("truetype");
+	font-display: swap;
+}
+
+@font-face
+{
+	font-family: "SarasaMonoSC";
+	font-style: italic;
+	font-weight: 700;
+	src: url("mono/SarasaMonoSC-BoldItalic.ttf") format("truetype");
+	font-display: swap;
+}
+
+:root
+{
+	--adw-text-font-primary: "SarasaGothicSC" !important;
+	--adw-text-font-monospace-primary: "SarasaMono" !important;
+}
