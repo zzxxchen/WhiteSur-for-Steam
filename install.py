@@ -132,7 +132,7 @@ def generate_windowcontrols(layout: str) -> str:
 body.DesktopUI,
 html.client_chat_frame
 {{
-	.title-bar-actions .title-area-icon
+	.title-bar-actions.window-controls .title-area-icon
 	{{
 		visibility: hidden !important;
 """
