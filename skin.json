@@ -9,8 +9,8 @@
         "repo_name": "Adwaita-for-Steam"
     },
 
-    "header_image": "https://raw.githubusercontent.com/tkashkin/Adwaita-for-Steam/master/screenshots/dark.png",
-    "splash_image": "https://raw.githubusercontent.com/tkashkin/Adwaita-for-Steam/master/screenshots/dark.png",
+    "header_image": "https://raw.githubusercontent.com/zzxxchen/WhiteSur-for-Steam/main/screenshots/library.png",
+    "splash_image": "https://raw.githubusercontent.com/zzxxchen/WhiteSur-for-Steam/main/screenshots/library.png",
 
     "tags": ["Adwaita", "GNOME", "GTK"],
 
@@ -114,6 +114,7 @@
             "values": {
                 "Adwaita": { "TargetCss": { "affects": [".*"], "src": "adwaita/fonts/adwaita/adwaita.css" } },
                 "Cantarell": { "TargetCss": { "affects": [".*"], "src": "adwaita/fonts/cantarell/cantarell.css" } },
+                "SarasaGothicSC": { "TargetCss": { "affects": [".*"], "src": "adwaita/fonts/sarasagothicsc/sarasagothicsc.css" } },
                 "System": { "TargetCss": { "affects": [".*"], "src": "adwaita/fonts/system/system.css" } }
             }
         },

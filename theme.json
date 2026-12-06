@@ -84,6 +84,7 @@
             "values": {
                 "Adwaita": { "injectors/cssloader/fonts/adwaita.css": ["desktop", "menu"] },
                 "Cantarell": { "injectors/cssloader/fonts/cantarell.css": ["desktop", "menu"] },
+                "SarasaGothicSC": { "injectors/cssloader/fonts/sarasagothicsc.css": ["desktop", "menu"] },
                 "System": { "adwaita/fonts/system/system.css": ["desktop", "menu"] }
             }
         },

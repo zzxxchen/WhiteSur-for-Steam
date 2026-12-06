@@ -1,11 +1,9 @@
-# Adwaita for Steam
+# WhiteSur for Steam
 
-A skin to make Steam look more like a native GNOME app
+A skin to make Steam better fit the WhiteSur theme.
 
 <p align="center">
-    <img alt="Dark" src="/screenshots/dark.png" width="45%">
-    &nbsp; &nbsp; &nbsp; &nbsp;
-    <img alt="Light" src="/screenshots/light.png" width="45%">
+    <img alt="WhiteSur for Steam" src="/screenshots/library.png">
 </p>
 
 ### Limitations
@@ -61,7 +59,7 @@ A skin to make Steam look more like a native GNOME app
 
 ## Installation
 
-Adwaita-for-Steam supports multiple installation methods:
+WhiteSur for Steam supports multiple installation methods:
 * [Installer script](#installer-script) - primary installation method, does not require any third-party CSS injectors.
 * [AdwSteamGtk](#adwsteamgtk) (Linux, flatpak) - graphical application to configure installation options and automatically install skin updates.
 * [Millennium](#millennium) - open-source modding framework for creating and managing Steam Client themes and plugins.
@@ -93,8 +91,8 @@ All installation methods except SFP support most of the available customization 
 ### Installer script
 
 ```bash
-git clone https://github.com/tkashkin/Adwaita-for-Steam
-cd Adwaita-for-Steam
+git clone https://github.com/zzxxchen/WhiteSur-for-Steam
+cd WhiteSur-for-Steam
 ./install.py
 ```
 
@@ -106,7 +104,7 @@ cd Adwaita-for-Steam
 | `--color-theme`           | `-c`  | Available themes (see `--list-options`)                                                                                               | `adwaita` | Select the overall color palette.                                                                                        |
 | `--color-scheme`          | `-s`  | `auto`, `light`, `dark`                                                                                                               | `auto`    | Follow the system appearance or force a light or dark theme.                                                             |
 | `--accent-color`          | `-a`  | `auto`, `theme`<br/>Predefined color - `blue`, `teal`, `green`, `yellow`, `orange`, `red`, `pink`, `purple`, `slate`<br/>Custom color | `auto`    | Choose an accent color.<br/>`auto` uses the system accent when supported.<br/>`theme` uses the selected theme's default. |
-| `--font`                  | `-f`  | `adwaita`, `cantarell`, `system`                                                                                                      | `adwaita` | Select the UI font.                                                                                                      |
+| `--font`                  | `-f`  | `adwaita`, `cantarell`, `sarasagothicsc`, `system`                                                                                    | `adwaita` | Select the UI font.                                                                                                      |
 | `--windowcontrols-theme`  |       | `auto`, `adwaita`, `breeze`, `windows`, `macos`                                                                                       | `auto`    | Choose the style of the window control buttons.                                                                          |
 | `--windowcontrols-layout` |       | `auto`, `gnome`, `pantheon`, `kde`, `windows`, `macos`, or a custom layout string                                                     | `auto`    | Choose the button placement.<br/>Custom layouts use the GNOME format, e.g. `close,minimize:maximize`.                    |
 | `--extra`                 | `-e`  | One or more extras (see `--list-options`)                                                                                             | None      | Enable optional tweaks such as UI customizations.                                                                        |
@@ -126,6 +124,8 @@ Examples:
 ./install.py -c catppuccin-macchiato -e login/hide-qr -e library/hide-whats-new
 # Install with a color theme and a custom CSS file
 ./install.py -c catppuccin-macchiato --custom-css /path/to/custom.css
+# WhiteSur defaults
+./install.py --windowcontrols-theme macos --windowcontrols-layout windows -f sarasagothicsc
 ```
 
 ### AdwSteamGtk
@@ -144,13 +144,13 @@ Examples:
 ### CSSLoader
 
 * Install [CSSLoader-Desktop](https://github.com/DeckThemes/CSSLoader-Desktop) or the `CSSLoader` plugin for [Decky Loader](https://decky.xyz).
-* Download the [latest Adwaita-for-Steam release](https://github.com/tkashkin/Adwaita-for-Steam/releases).
+* Download the [latest WhiteSur for Steam release](https://github.com/zzxxchen/WhiteSur-for-Steam/releases).
 * Extract files to `~/homebrew/themes/Adwaita`.
 * Enable the theme in CSSLoader.
 
 ### SFP
 
 * Install [SFP](https://github.com/PhantomGamers/SFP).
-* Download the [latest Adwaita-for-Steam release](https://github.com/tkashkin/Adwaita-for-Steam/releases).
+* Download the [latest WhiteSur for Steam release](https://github.com/zzxxchen/WhiteSur-for-Steam/releases).
 * Extract files to `<Steam directory>/steamui/skins/Adwaita`.
 * Enable the theme in SFP.
